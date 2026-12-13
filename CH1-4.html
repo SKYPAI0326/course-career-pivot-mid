@@ -18,19 +18,19 @@
 <link rel="canonical" href="https://skypai0326.github.io/course-career-pivot-mid/CH1-4.html">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--c-bg:#f5f3ee;--c-surface:#edeae3;--c-card:#ffffff;--c-border:#d8d4cb;--c-border-soft:#e8e4da;--c-text:#2c2b28;--c-muted:#7a766d;--c-faint:#bcb8ae;--c-main:#8a7a9e;--radius:4px;--radius-sm:3px;--content-w:780px}
+:root{--c-bg:#f7fafc;--c-surface:#eef3f9;--c-card:#fcfdfe;--c-border:#dee7ef;--c-border-soft:#e8eef4;--c-text:#344552;--c-muted:#586c80;--c-faint:#5d7083;--c-main:#59558a;--radius:4px;--radius-sm:3px;--content-w:780px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-text);line-height:1.8}
 .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--c-text);color:#fff;padding:10px 16px;border-radius:0 0 var(--radius) 0;font-size:.85rem;text-decoration:none}
 .skip-link:focus{left:0}
 a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--c-text);outline-offset:2px;border-radius:4px}
-.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(245,243,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
+.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(247,250,252,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
 .logo{font-family:'Shippori Mincho',serif;font-weight:700;font-size:1.05rem;color:var(--c-text);letter-spacing:.05em;text-decoration:none}
 .topbar-divider{width:1px;height:18px;background:var(--c-border)}
 .topbar-sub{font-size:.8rem;color:var(--c-muted)}
 .spacer{flex:1}
-.topbar-tag{font-size:.72rem;color:var(--c-main);border:1px solid rgba(138,122,158,.3);background:transparent;padding:3px 12px;border-radius:99px;font-weight:500;letter-spacing:.06em}
+.topbar-tag{font-size:.72rem;color:var(--c-main);border:1px solid rgba(89,85,138,.3);background:transparent;padding:3px 12px;border-radius:99px;font-weight:500;letter-spacing:.06em}
 .progress-strip{height:2px;background:transparent;position:sticky;top:56px;z-index:49}
 .progress-fill{height:100%;background:var(--c-text);opacity:.75;width:0%;transition:width .1s}
 .page-hero{max-width:var(--content-w);margin:0 auto;padding:64px 48px 48px}
@@ -84,7 +84,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .split-table td{padding:10px 14px;border-bottom:1px solid var(--c-border-soft);color:var(--c-text);line-height:1.7;vertical-align:top}
 .split-table tr:last-child td{border-bottom:0}
 .split-table td.col-fail{border-left:2px solid var(--c-border-soft);color:var(--c-muted);font-size:.83rem}
-.split-table td.col-keep{border-left:2px solid rgba(138,122,158,.25);font-size:.83rem}
+.split-table td.col-keep{border-left:2px solid rgba(89,85,138,.25);font-size:.83rem}
 .split-table td:first-child{font-weight:500;color:var(--c-muted);font-size:.78rem;width:2em;text-align:center}
 /* 對照表 */
 .compare-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.86rem}
@@ -132,7 +132,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .handout-card-body li{margin-bottom:6px}
 .handout-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:16px 0}
 .handout-col-head{font-size:.76rem;font-weight:500;color:var(--c-muted);letter-spacing:.08em;margin-bottom:8px;border-bottom:1px solid var(--c-border-soft);padding-bottom:6px}
-.handout-col-head.keep{color:var(--c-main);border-bottom-color:rgba(138,122,158,.3)}
+.handout-col-head.keep{color:var(--c-main);border-bottom-color:rgba(89,85,138,.3)}
 .handout-lines{display:flex;flex-direction:column;gap:8px}
 .handout-line{display:grid;grid-template-columns:1.5em 1fr 4em;gap:6px;align-items:start}
 .handout-line-num{font-size:.78rem;color:var(--c-faint);text-align:center;padding-top:4px}
@@ -145,7 +145,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .quiz-q{font-size:.92rem;font-weight:500;color:var(--c-text);margin-bottom:14px;line-height:1.8}
 .quiz-opts{display:flex;flex-direction:column;gap:8px;margin-bottom:14px}
 .quiz-opt{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);cursor:pointer;font-size:.88rem;color:var(--c-text);transition:border-color .15s,background .15s}
-.quiz-opt:hover{border-color:var(--c-main);background:rgba(138,122,158,.04)}
+.quiz-opt:hover{border-color:var(--c-main);background:rgba(89,85,138,.04)}
 .quiz-opt input[type="radio"]{margin:0;accent-color:var(--c-main)}
 .quiz-opt input[type="radio"]:checked + span{color:var(--c-main);font-weight:500}
 .quiz-ans{font-size:.88rem;color:var(--c-muted);margin-top:10px}
@@ -156,8 +156,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .quiz-textarea:focus{border-color:var(--c-main)}
 /* 導覽 */
 .nav-footer{max-width:var(--content-w);margin:0 auto;padding:32px 48px 64px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-.nav-btn{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--c-main);text-decoration:none;padding:10px 20px;border:1px solid rgba(138,122,158,.3);border-radius:var(--radius);transition:background .2s,border-color .2s}
-.nav-btn:hover{background:rgba(138,122,158,.07);border-color:var(--c-main)}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;font-size:.85rem;color:var(--c-main);text-decoration:none;padding:10px 20px;border:1px solid rgba(89,85,138,.3);border-radius:var(--radius);transition:background .2s,border-color .2s}
+.nav-btn:hover{background:rgba(89,85,138,.07);border-color:var(--c-main)}
 .nav-btn.primary{background:var(--c-main);color:#fff;border-color:var(--c-main)}
 .nav-btn.primary:hover{filter:brightness(.92)}
 .footer{border-top:1px solid var(--c-border);padding:24px 48px;display:flex;align-items:center;gap:16px}
@@ -171,15 +171,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 </head>
 <body>
 <style id="_gs">
-#_gate{position:fixed;inset:0;z-index:9999;background:#f5f3ee;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
-#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fff;border:1px solid #d8d4cb;border-radius:6px;text-align:center}
-#_gate-title{font-family:'Noto Serif TC',serif;font-size:1.35rem;font-weight:700;color:#2c2b28;margin-bottom:8px}
-#_gate-sub{font-size:.8rem;color:#8c8880;margin-bottom:28px;line-height:1.7}
-#_gate-input{width:100%;padding:10px 14px;border:1px solid #d8d4cb;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f5f3ee;color:#2c2b28;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
-#_gate-input:focus{border-color:#6b7fa3;background:#fff}
-#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#6b7fa3;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
-#_gate-btn:hover{background:#5c6f91}
-#_gate-err{font-size:.76rem;color:#b5703a;margin-top:10px;min-height:16px}
+#_gate{position:fixed;inset:0;z-index:9999;background:#f7fafc;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
+#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fcfdfe;border:1px solid #dee7ef;border-radius:6px;text-align:center}
+#_gate-title{font-family:'Shippori Mincho',serif;font-size:1.35rem;font-weight:700;color:#344552;margin-bottom:8px}
+#_gate-sub{font-size:.8rem;color:#586c80;margin-bottom:28px;line-height:1.7}
+#_gate-input{width:100%;padding:10px 14px;border:1px solid #dee7ef;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f7fafc;color:#344552;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
+#_gate-input:focus{border-color:#59558a;background:#fcfdfe}
+#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#59558a;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
+#_gate-btn:hover{background:#45426e}
+#_gate-err{font-size:.76rem;color:#9a463d;margin-top:10px;min-height:16px}
 </style>
 <div id="_gate">
   <div id="_gate-box">
@@ -215,7 +215,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
     <div class="callout-icon" aria-hidden="true">★</div>
     <div class="callout-body"><strong>核心心法</strong>：<em style="color:var(--c-main);font-style:normal">年資不能直接上履歷，事件證據可以。</em><br>履歷上寫「資深 X 年」是身份標籤，HR 看完一秒淡掉；履歷上寫「我做了哪 10 件具體事，每件產生什麼結果」是可驗證的證據，HR 會停下來讀。本單元產出的「工作事件 ≥ 10 件」就是替代「年資數字」的硬通貨。</div>
   </div>
-  <div class="callout info" style="margin:0 0 24px;background:var(--c-surface);border-left:3px solid #b5703a">
+  <div class="callout info" style="margin:0 0 24px;background:var(--c-surface);border-left:3px solid #59558a">
     <div class="callout-icon" aria-hidden="true">📋</div>
     <div class="callout-body"><strong>拿出 CH1-2 假設卡</strong>　·　今天 CH1-4 驗證的是<strong>「下午要驗證 3 件」</strong>欄的第 1 步：寫工作事件清單 ≥ 10 件。<br><br>寫的時候 <strong>不要用雙測結果篩選</strong>——挑「做得最有成就感」「做得最累」「跟雙測結果不一致」的事件各 3 件，這就是接下來拆「可遷移技能」的素材。</div>
   </div>
@@ -992,7 +992,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 
 <!-- 假設卡更新提示（Codex L3 8c9e9c35 建議） -->
 <section class="lesson-section" style="padding-top:0">
-  <div class="callout key" style="border-left:3px solid #b5703a">
+  <div class="callout key" style="border-left:3px solid #59558a">
     <div class="callout-icon" aria-hidden="true">📋</div>
     <div class="callout-body"><strong>更新假設卡「工作質性 + 禁區」欄</strong>　·　離開本章前 30 秒：把可遷移技能清單（5-7 條）的「強項 3 條」回填到假設卡，把「明顯弱項 2 條」寫進「禁區」。<br><br><strong>關鍵</strong>：如果工作事件指向的可遷移技能與 CH1-2 雙測結果<strong>不一致</strong>——以工作事件為準。事件是「你真的做過的」，雙測是「你過去 3 個月覺得的」。</div>
   </div>
