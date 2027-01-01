@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -618,7 +620,7 @@ figure[data-kind="示意"] .reflection-prompt,figure[data-kind="互動"] .reflec
 <div class="outcome-item">能用 fill-form 一鍵組合 prompt，把 CH2-1 的 STAR 草稿貼進 ChatGPT 送出，10 秒完成</div>
 <div class="outcome-item">能識別 AI 潤稿 3 種常見過頭（誇大數字 / 套話堆砌 / 失去個人風格），逐句找出問題點</div>
 <div class="outcome-item">能用改回 3 招（刪誇大 / 換口語 / 加細節）把 AI 輸出拉回「像你本人說話」，產出可送出的最終版段落</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>破題：<em>ChatGPT 把你的 22 年改成廢話了</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">ChatGPT 預設模式是「讓文字看起來更漂亮」，但「漂亮」對履歷往往是減分。轉職的真實競爭力在具體數字與真實經歷——AI 潤稿後如果全盤接受，HR 一眼就看出「這是 AI 寫的」，反而失去最重要的真實感。</p><p>主角 A 把 CH2-1 辛苦寫好的那段 STAR 貼進 ChatGPT，輸入「請幫我潤飾這段履歷」按下 enter。3 秒後回來：</p><p>「主導重大變革，成功達成 200% 績效提升。透過卓越的領導力，賦能團隊協同創新，建立業界標竿級品質管理體系，實現生產效能的指數型躍升。」</p><p>主角 A 愣住。他原本寫的是「帶 8 人團隊 6 個月把良率從 78% 拉到 93%、節省返工成本 NT$ 480 萬」。ChatGPT 把所有具體數字拿掉，換成「200% 績效」「指數型躍升」這種顧問公司簡報才會出現的廢話。</p><section data-kind="重點"><p>⚠
+</div></figure><p data-kind="眉標">(01)</p><h2>破題：<em>ChatGPT 把你的 22 年改成廢話了</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">ChatGPT 預設模式是「讓文字看起來更漂亮」，但「漂亮」對履歷往往是減分。轉職的真實競爭力在具體數字與真實經歷——AI 潤稿後如果全盤接受，HR 一眼就看出「這是 AI 寫的」，反而失去最重要的真實感。</p><p>主角 A 把 CH2-1 辛苦寫好的那段 STAR 貼進 ChatGPT，輸入「請幫我潤飾這段履歷」按下 enter。3 秒後回來：</p><p>「主導重大變革，成功達成 200% 績效提升。透過卓越的領導力，賦能團隊協同創新，建立業界標竿級品質管理體系，實現生產效能的指數型躍升。」</p><p>主角 A 愣住。他原本寫的是「帶 8 人團隊 6 個月把良率從 78% 拉到 93%、節省返工成本 NT$ 480 萬」。ChatGPT 把所有具體數字拿掉，換成「200% 績效」「指數型躍升」這種顧問公司簡報才會出現的廢話。</p><section data-kind="重點"><p>⚠
 <strong>AI 是輔助不是主軸。</strong>這 25 分鐘要學的不是「ChatGPT 怎麼用」——那是另一門課（ai-workshop）的事。你要學的是：<strong>怎麼把 ChatGPT 當編輯，而不是讓 ChatGPT 當你。</strong>AI 潤稿過頭時你要看得出來、改得回來，否則送出去的履歷會被 HR 一眼看穿「這是 AI 寫的」，反而失分。
 </p></section><p data-kind="眉標">(02)</p><h2>核心概念：<em>fill-form + 過頭 3 種 + 改回 3 招</em></h2><h3>概念 1 fill-form 一鍵組合 prompt</h3><p>不是教你寫 prompt，是給你 3 個欄位填一填，按下按鈕自動拼成完整指令並複製到剪貼簿，貼到 ChatGPT 就送出。降低「不知道怎麼下指令」的心理門檻。</p><h3>概念 2 AI 潤稿 3 種過頭</h3><p>ChatGPT 預設模式會犯的 3 個問題：<strong>誇大數字</strong>（把 78%→93% 變成「200% 提升」）、<strong>堆砌套話</strong>（「卓越 / 賦能 / 協同 / 變革」）、<strong>失去個人風格</strong>（你說話是口語句，AI 改成公文體）。</p><h3>概念 3 改回 3 招</h3><p>拿到 AI 輸出後不全盤接受：<strong>招 1 刪掉誇大</strong>、<strong>招 2 換回口語動詞</strong>、<strong>招 3 加回個人化細節</strong>——把履歷拉回「像你本人在說話」。</p><h3>概念 4 AI 的真實價值</h3><p>ChatGPT 在履歷潤稿的真正用途是「把 STAR 四段合成一段流暢敘述」，不是「替你寫新內容」。發現「改回後幾乎回到原稿」——這正是成功訊號。</p><p>你會覺得「為什麼不教更多 ChatGPT 技巧」？因為 14-22 年資的你跟 25 歲的人在求職市場上拼的不是「誰會用 AI」，是「誰的真實經歷有說服力」。AI 在這裡只是把你的真實話改順，不是替你寫新的話。</p><p data-kind="眉標">(03)</p><h2>操作示範：<em>主角 A 完整走一遍</em></h2><p>主角 A 從 CH2-1 帶來這段 STAR 原稿（製造業 QA 主管帶 8 人團隊建立 SOP）：</p><figure data-kind="示意"><div class="handout-card" style="margin:0 0 24px">
 <div class="handout-header">

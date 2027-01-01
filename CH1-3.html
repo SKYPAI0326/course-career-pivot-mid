@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -639,7 +641,7 @@ figure[data-kind="示意"] .quiz-ans div,figure[data-kind="互動"] .quiz-ans di
 <div class="outcome-item">能從 20 個價值觀詞用 100 元預算競標出前 5 大，且金額有差異（不是 5 個各 20 元）</div>
 <div class="outcome-item">能填出 Ikigai 四圈（擅長 / 喜歡 / 賺錢 / 世界需要）各 3–5 條具體事項</div>
 <div class="outcome-item">能找出至少 1 個 3 圈交集區，對應到具體職位類型（不是「行銷類」這種範圍詞）</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>破題｜<em>為什麼要拍賣，不能直接選 5 個</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">學員對「找到自我」這類議題容易表面配合、實則應付——因為職場訓練讓他們把「真心話」收起來。主角 B「女兒問你長大想做什麼」這個場景，把學員拉回「最後一次想這件事是 20 歲」的時點。語氣定位：「你過去 14 年壓抑了哪些價值觀？」不是「找到天命你就快樂了」。</p><p>主角 B 上週跟我說：「我這 14 年，每天早上 8 點半到公司，最重視的就是『準時』和『不出錯』。」</p><p>我問她：「那這兩個是你真正在乎的，還是公司逼你變成這樣？」</p><p>她想了 30 秒，眼眶紅了：「我女兒今年上小一。前幾天她問我：『媽媽你長大想做什麼？』我發現我答不出來——因為我已經 <strong>早就沒有人問我這個問題了。</strong>」</p><p><strong>轉職卡住的九成不是因為不知道擅長什麼。</strong>卡住的是「我擅長的事，是我真正在乎的事嗎？」主角 B 擅長行政、擅長準時不出錯——但她真正在乎的可能是「創意」「影響力」「平衡」。過去 14 年她被工作磨成另一個人。</p><p>接下來 35 分鐘要做兩件事：(1) <strong>價值觀拍賣 15 分鐘</strong>：從 20 個詞用 100 元預算競標出前 5 大——拿錢競標才會逼出在乎的；(2) <strong>Ikigai 四圈 15 分鐘</strong>：把擅長 / 喜歡 / 賺錢 / 世界需要四圈疊起來，找出至少 3 圈交集區。</p><p data-kind="眉標">(02)</p><h2>概念｜<em>價值觀拍賣</em> — 20 詞 × 100 元預算</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">你問學員「家庭重不重要」「健康重不重要」，他全會點頭。拍賣的設計目的是強迫排序：「家庭 60 元」vs「家庭 20 元」——金額本身就是訊號。「我願意花 60 元買家庭，10 元買成就」代表你接下來 10 年不能常加班把家庭排在後面。</p><p>以下 20 個價值觀詞，每個起標 10 元。你有 100 元預算，競標出最多 5 個。金額可以不平均——這是重點所在。</p><table>
+</div></figure><p data-kind="眉標">(01)</p><h2>破題｜<em>為什麼要拍賣，不能直接選 5 個</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">學員對「找到自我」這類議題容易表面配合、實則應付——因為職場訓練讓他們把「真心話」收起來。主角 B「女兒問你長大想做什麼」這個場景，把學員拉回「最後一次想這件事是 20 歲」的時點。語氣定位：「你過去 14 年壓抑了哪些價值觀？」不是「找到天命你就快樂了」。</p><p>主角 B 上週跟我說：「我這 14 年，每天早上 8 點半到公司，最重視的就是『準時』和『不出錯』。」</p><p>我問她：「那這兩個是你真正在乎的，還是公司逼你變成這樣？」</p><p>她想了 30 秒，眼眶紅了：「我女兒今年上小一。前幾天她問我：『媽媽你長大想做什麼？』我發現我答不出來——因為我已經 <strong>早就沒有人問我這個問題了。</strong>」</p><p><strong>轉職卡住的九成不是因為不知道擅長什麼。</strong>卡住的是「我擅長的事，是我真正在乎的事嗎？」主角 B 擅長行政、擅長準時不出錯——但她真正在乎的可能是「創意」「影響力」「平衡」。過去 14 年她被工作磨成另一個人。</p><p>接下來 35 分鐘要做兩件事：(1) <strong>價值觀拍賣 15 分鐘</strong>：從 20 個詞用 100 元預算競標出前 5 大——拿錢競標才會逼出在乎的；(2) <strong>Ikigai 四圈 15 分鐘</strong>：把擅長 / 喜歡 / 賺錢 / 世界需要四圈疊起來，找出至少 3 圈交集區。</p><p data-kind="眉標">(02)</p><h2>概念｜<em>價值觀拍賣</em> — 20 詞 × 100 元預算</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">你問學員「家庭重不重要」「健康重不重要」，他全會點頭。拍賣的設計目的是強迫排序：「家庭 60 元」vs「家庭 20 元」——金額本身就是訊號。「我願意花 60 元買家庭，10 元買成就」代表你接下來 10 年不能常加班把家庭排在後面。</p><p>以下 20 個價值觀詞，每個起標 10 元。你有 100 元預算，競標出最多 5 個。金額可以不平均——這是重點所在。</p><table>
 <thead>
 <tr>
 <th>#</th>
@@ -706,7 +708,7 @@ figure[data-kind="示意"] .quiz-ans div,figure[data-kind="互動"] .quiz-ans di
 <div class="fill-form-label" style="margin-bottom:8px">最捨不得砍的第 6 個</div>
 <input aria-label="最捨不得砍的第 6 個價值觀" class="fill-blank" placeholder="這條常比前 5 大更說明你被壓抑了什麼" style="max-width:360px" type="text"/>
 </div>
-</div></figure><p><strong>反例（轉職常見誤區）</strong>：主角 A（製造業 22 年）第一次做拍賣，5 個各 20 元——成就 / 安全感 / 家庭 / 健康 / 學習。我問他「你 22 年 QA 主管的薪水，是安全感給你的還是成就給你的？」他說安全感。<br/>第二次他改成：安全感 50 / 學習 20 / 影響力 15 / 家庭 10 / 健康 5。<strong>這個版本才接近真實的他。平均分 = 不敢面對排序。</strong></p><p data-kind="眉標">(03)</p><h2>概念｜<em>Ikigai 四圈圖</em> — 進階版特化</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">網路 Ikigai 都教「找 4 圈交集 = 甜蜜點」。本課最關鍵的調整是：<strong>4 圈交集找不到很正常，3 圈交集就足夠。</strong>22 歲的 4 圈交集像摘果子；有 10 年以上職涯的 4 圈交集像中樂透。這不是安慰獎，是現實設計。</p><p>「Ikigai」（生き甲斐）是日文，字面意思「值得活著的理由」。圖由四個重疊的圓組成：</p><figure data-kind="互動" data-value="CH1-3.html#2"><svg aria-hidden="true" class="ikigai-svg" viewbox="0 0 420 380" xmlns="http://www.w3.org/2000/svg">
+</div></figure><p><strong>反例（轉職常見誤區）</strong>：主角 A（製造業 22 年）第一次做拍賣，5 個各 20 元——成就 / 安全感 / 家庭 / 健康 / 學習。我問他「你 22 年 QA 主管的薪水，是安全感給你的還是成就給你的？」他說安全感。<br/>第二次他改成：安全感 50 / 學習 20 / 影響力 15 / 家庭 10 / 健康 5。<strong>這個版本才接近真實的他。平均分 = 不敢面對排序。</strong></p><p data-kind="眉標">(03)</p><h2>概念｜<em>Ikigai 四圈圖</em> — 進階版特化</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">網路 Ikigai 都教「找 4 圈交集 = 甜蜜點」。本課最關鍵的調整是：<strong>4 圈交集找不到很正常，3 圈交集就足夠。</strong>22 歲的 4 圈交集像摘果子；有 10 年以上職涯的 4 圈交集像中樂透。這不是安慰獎，是現實設計。</p><p>「Ikigai」（生き甲斐）是日文，字面意思「值得活著的理由」。圖由四個重疊的圓組成：</p><figure data-kind="互動" data-value="CH1-3.html#2"><svg aria-hidden="true" class="ikigai-svg" viewbox="0 0 420 380" xmlns="http://www.w3.org/2000/svg">
 <!-- 四個半透明圓 -->
 <circle cx="210" cy="130" fill="rgba(138,122,158,.12)" r="100" stroke="rgba(138,122,158,.45)" stroke-width="1.5"></circle>
 <circle cx="130" cy="250" fill="rgba(138,122,158,.12)" r="100" stroke="rgba(138,122,158,.45)" stroke-width="1.5"></circle>
@@ -746,7 +748,7 @@ figure[data-kind="示意"] .quiz-ans div,figure[data-kind="互動"] .quiz-ans di
 <div class="tool-list-item"><span class="tool-check" style="color:var(--c-faint)">✗</span>4 圈交集 = 22 歲版本的理想，不是你現階段的現實門檻</div>
 </div></figure><section data-kind="重點"><p>△
 <strong>網路上 Ikigai 都告訴你「找 4 圈交集」。我直接告訴你：4 圈交集找不到很正常，找 3 圈交集就足夠。</strong><br/><br/>22 歲：你的「擅長」「喜歡」還在塑形，4 圈交集相對容易。有 10 年以上職涯的你：「擅長」是 14 年職涯固化的，「能賺錢」要對得起房貸，4 圈交集像中樂透。<br/><strong>3 圈交集是起點，不是安慰獎。第 4 圈是 50 歲後可以慢慢加上去的。</strong>
-</p></section><p data-kind="眉標">(04)</p><h2>案例｜<em>主角 B 完整 Ikigai 填寫範例</em></h2><p data-kind="導言">主角 B — 行政 8 年 → 想跨 B2B 行銷企劃</p><p data-kind="導言">CH1-3 指定主示範角色。行政 → 行銷的價值觀變化最有教育性——「擅長的」不等於「喜歡的」，拍賣後才知道她最壓抑的是「創意」。</p><h3>主角 B 拍賣結果</h3><table>
+</p></section><p data-kind="眉標">(04)</p><h2>案例｜<em>主角 B 完整 Ikigai 填寫範例</em></h2><p data-kind="眉標">主角 B — 行政 8 年 → 想跨 B2B 行銷企劃</p><p data-kind="導言">CH1-3 指定主示範角色。行政 → 行銷的價值觀變化最有教育性——「擅長的」不等於「喜歡的」，拍賣後才知道她最壓抑的是「創意」。</p><h3>主角 B 拍賣結果</h3><table>
 <thead>
 <tr>
 <th>排名</th>

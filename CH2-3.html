@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -650,7 +652,7 @@ figure[data-kind="示意"] .ft-row:last-child .ft-cell,figure[data-kind="互動"
 <div class="outcome-item">能說出轉職面試 5 大問題背後面試官各自的擔憂，以及「保守版 vs 主動版」兩框架的適用情境</div>
 <div class="outcome-item">能指出常見 NG 答法為什麼會觸發負面判斷，舉出 2 個以上具體例子</div>
 <div class="outcome-item">能對照自己的 PDP × MBTI 結果，從 5 大問題中挑 2 題寫出完整回答（200-300 字），作為 CH2-4 模擬面試的口說素材</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>破題：<em>主角 A 凍了 3 秒</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">轉職面試最危險的不是不會回答，是「腦子有 5 個版本的答案，每個都覺得不對」。這 40 分鐘把轉職特化的 5 道地雷題拆透，每題給你心理學依據——不只是話術，是「為什麼這樣答 HR 才會買單」的底層邏輯。你理解 why，下次題目稍微變形你還是能回；只記話術，題目一變你又凍住。</p><p>主角 A 坐在那家中型製造業的會議室裡。對面那位產品總監看起來大概 35 歲。簡歷已經寄出兩週，今天是第一輪面試。主角 A 把 22 年的工具機 QA 經驗濃縮成 2 頁，履歷他自認已經寫得很乾淨——量化成就、跨部門協調、團隊規模，能放的都放了。</p><p>總監看了眼履歷，抬頭，第一個問題：</p><p>「我看你在那邊待了 22 年。為什麼這個年紀想換工作？」</p><p>主角 A 凍了 3 秒。他知道對方在問什麼——不是真的想知道「動機」，是在判斷「你會不會穩」「你會不會撐 3 個月就走」「你願意被 32 歲的我管嗎」。他腦子裡有 5 個版本的答案，但每個都怪：</p><ul>
+</div></figure><p data-kind="眉標">(01)</p><h2>破題：<em>主角 A 凍了 3 秒</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">轉職面試最危險的不是不會回答，是「腦子有 5 個版本的答案，每個都覺得不對」。這 40 分鐘把轉職特化的 5 道地雷題拆透，每題給你心理學依據——不只是話術，是「為什麼這樣答 HR 才會買單」的底層邏輯。你理解 why，下次題目稍微變形你還是能回；只記話術，題目一變你又凍住。</p><p>主角 A 坐在那家中型製造業的會議室裡。對面那位產品總監看起來大概 35 歲。簡歷已經寄出兩週，今天是第一輪面試。主角 A 把 22 年的工具機 QA 經驗濃縮成 2 頁，履歷他自認已經寫得很乾淨——量化成就、跨部門協調、團隊規模，能放的都放了。</p><p>總監看了眼履歷，抬頭，第一個問題：</p><p>「我看你在那邊待了 22 年。為什麼這個年紀想換工作？」</p><p>主角 A 凍了 3 秒。他知道對方在問什麼——不是真的想知道「動機」，是在判斷「你會不會穩」「你會不會撐 3 個月就走」「你願意被 32 歲的我管嗎」。他腦子裡有 5 個版本的答案，但每個都怪：</p><ul>
 <li>「我想跨領域」→ 太空泛</li>
 <li>「製造業前景不好」→ 像抱怨前東家</li>
 <li>「我女兒上大學了想換個跑道」→ 太私人</li>
@@ -746,16 +748,13 @@ Q3
 能接受降薪嗎？
 主角 A · 年薪 120 萬 → B2B 製造業數位轉型 PM 約 105 萬
 ▶
-</summary><p>
-面試官在擔心什麼
-</p><ul>
+</summary><p><strong>面試官在擔心什麼</strong></p><ul>
 <li><strong>撐不久</strong>——「降薪進來，3 個月後反悔了怎麼辦？訓練成本付了還要重招」</li>
 <li><strong>心不甘情不願</strong>——「嘴上說可以，心裡委屈，工作態度會反映出來」</li>
 <li><strong>薪資談判底牌</strong>——「他主動說可以降，那我可以再砍嗎？」</li>
 </ul><section data-kind="重點"><p>⚠
 <strong>這題最需要警覺：你的答法會直接決定薪資談判結果。</strong> CH2-5 會教薪資談判劇本，但 CH2-3 的答法已先設下談判基線。
-</p></section><p>回答框架
-</p><figure data-kind="示意"><div class="framework-grid">
+</p></section><p><strong>回答框架</strong></p><figure data-kind="示意"><div class="framework-grid">
 <div class="framework-card">
 <div class="framework-type">框架 A · 保守版</div>
 <div class="framework-struct">不正面說「可以」→ 設條件 → 把焦點導回工作內容</div>
@@ -778,8 +777,7 @@ Q3
 <div class="ng-label">NG 答法 3</div>
 <div class="ng-text">「能不能降要看公司能給我多少。」</div>
 <div class="ng-why">過度被動 + 把談判主導權拱手讓人。你給數字，對方在你的數字基礎上談；你不給，對方在他預算下限報你。</div>
-</div></figure><p>完整示範稿（主角 A · 主動版）
-</p><figure data-kind="示意"><div class="script-block">
+</div></figure><p><strong>完整示範稿（主角 A · 主動版）</strong></p><figure data-kind="示意"><div class="script-block">
 <div class="script-label">SCRIPT · 約 310 字 · 口說約 1 分 50 秒</div>
 <div class="script-text">「我打開來說。我前東家 120，這次我願意接受到 95 上下，這個落差我消化得了，原因是這份工作讓我接觸到的『產品判斷力』訓練是 120 的舊工作給不了的，我把那 25 的差額當學費。<br/><br/>為什麼是 95 不是 80？因為我能直接帶來 3 件事：第一，貴公司現在 30 人正在從 startup 進到流程化階段，我過去 5 年帶 8 人團隊建立全廠 QA SOP 的經驗能直接上手，不需要 6 個月暖機；第二，貴公司客戶有約 60% 是製造業背景，我 22 年累積的這層信任你沒辦法用招聘費買到；第三，我這年紀換工作不會再換，5 年內你不用為這個職位再招人，這個『不流動成本』本身就值錢。<br/><br/>如果 95 對貴公司預算太緊，我可以接受『90 + 滿 1 年補 5』這種結構。我的底線是 90，再低我會擔心自己 6 個月後心態不平衡，那對雙方都不好。」</div>
 <div class="script-meta">主動版示範 · 主攻 B2B 製造業數位轉型 PM 情境（90-95 區間）· 已預埋 CH2-5 薪資談判「接受 10% 降薪劇本」</div>
@@ -831,16 +829,13 @@ Q5
 職涯空窗 / 為什麼被資遣？
 通用範例（兩條主線都適用）
 ▶
-</summary><p>
-面試官在擔心什麼
-</p><ul>
+</summary><p><strong>面試官在擔心什麼</strong></p><ul>
 <li><strong>隱情</strong>——「你不是主動離開，那是發生了什麼？跟主管打架？做錯事？」</li>
 <li><strong>能力問題</strong>——「公司資遣有篩選，你是不是績效最差那批？」</li>
 <li><strong>空窗期幹什麼</strong>——「6 個月沒工作，你是『主動規劃』還是『找不到工作』？」</li>
 </ul><section data-kind="重點"><p>⚠
 <strong>5 題裡這題最不能說謊。</strong>HR 一通電話打給前公司就能查證，講半假話被抓到比直接承認還慘。
-</p></section><p>回答框架
-</p><figure data-kind="示意"><div class="framework-grid">
+</p></section><p><strong>回答框架</strong></p><figure data-kind="示意"><div class="framework-grid">
 <div class="framework-card">
 <div class="framework-type">框架 A · 保守版（被資遣 / 公司關閉）</div>
 <div class="framework-struct">給「為什麼」事實 → 不抱怨不過度解釋 → 把空窗期講成「主動的選擇」</div>
@@ -863,8 +858,7 @@ Q5
 <div class="ng-label">NG 答法 3</div>
 <div class="ng-text">「這段時間我在思考人生方向。」</div>
 <div class="ng-why">等於「我什麼都沒做」。學員「思考」不是有效活動，「思考的成果」才是。要有具體交代——讀完 X 本書 / 完成 Y 認證 / 接案 Z 個。</div>
-</div></figure><p>完整示範稿（通用範例 · 保守版 · 被資遣情境）
-</p><figure data-kind="示意"><div class="script-block">
+</div></figure><p><strong>完整示範稿（通用範例 · 保守版 · 被資遣情境）</strong></p><figure data-kind="示意"><div class="script-block">
 <div class="script-label">SCRIPT · 約 330 字 · 口說約 1 分 55 秒</div>
 <div class="script-text">「我前東家在 2024 年第四季做了組織重整，把跨境電商事業部整個收掉，連同主管在內 12 個人一起離開，我是其中之一。<br/><br/>拿到資遣費的當下我可以馬上投履歷，但我刻意慢下來。原因是我發現自己這 8 年只做了一個產業、一種角色，如果直接跳下一份很可能又進到類似的位置。我給自己設了 4 個月期限，要把『下一份做什麼』想清楚。<br/><br/>這 4 個月我做了三件事：第一，跟 5 位不同產業的朋友各約一次 2 小時的職涯訪談，了解他們的日常和痛點；第二，自學完 Google Project Management Certificate（6 週課程）；第三，幫一位獨立電商朋友做了 3 個月的營運顧問，從訂單流程到 Shopify 後台設定，這部分我有帶 case study 過來，等下可以看。<br/><br/>這 4 個月對我來說不是『找不到工作』，是『先想清楚要找什麼工作』。現在我來面試貴公司是因為這份工作的職責跟我這 4 個月想清楚的方向高度吻合，不是因為我已經餓到不能再挑。」</div>
 <div class="script-meta">保守版示範 · 把「被動資遣」轉成「主動安排空窗」是這題關鍵動作 · 空窗期具體 3 件交代</div>

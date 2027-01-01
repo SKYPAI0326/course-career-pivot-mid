@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -580,7 +582,6 @@ figure[data-kind="示意"] .compare-dt,figure[data-kind="互動"] .compare-dt{fo
 figure[data-kind="示意"] .compare-dd,figure[data-kind="互動"] .compare-dd{font-size:.88rem;color:var(--c-text);line-height:1.8;margin:0}
 figure[data-kind="示意"] .compare-dd strong,figure[data-kind="互動"] .compare-dd strong{color:var(--c-text);font-weight:700}
 figure[data-kind="示意"] .compare-dd em,figure[data-kind="互動"] .compare-dd em{font-style:normal;color:var(--c-main);font-weight:500}
-figure[data-kind="示意"] .mbti-group-label,figure[data-kind="互動"] .mbti-group-label{font-family:'Shippori Mincho',serif;font-size:.95rem;font-weight:700;color:var(--c-text);letter-spacing:.05em;margin:28px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--c-border-soft)}
 figure[data-kind="示意"] .mbti-grid,figure[data-kind="互動"] .mbti-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
 figure[data-kind="示意"] .mbti-card,figure[data-kind="互動"] .mbti-card{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:18px 20px}
 figure[data-kind="示意"] .mbti-type,figure[data-kind="互動"] .mbti-type{font-family:'Shippori Mincho',serif;font-size:1.1rem;font-weight:700;color:var(--c-text);margin-bottom:2px}
@@ -826,7 +827,7 @@ figure[data-kind="示意"] .aipt-out.aipt-show,figure[data-kind="互動"] .aipt-
 <div class="outcome-item">能完成 PDP 30 題 + MBTI 16 題，讀出 PDP 主導軸與 MBTI 16 型</div>
 <div class="outcome-item">能從 16 型 × 工作質性對應表找到自己那格，圈出 2 條工作質性</div>
 <div class="outcome-item">能寫下 2 條可能職位路線，並理解這只是假設，等下午工作事件再篩</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>為什麼要雙測，不是只做 MBTI</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">網路上的 MBTI 只測「心理偏好」，給的職位建議往往脫離現實。把行為風格（PDP）與心理偏好（MBTI）交叉看，才能找到「你真實會做、做了又不會耗盡自己」的工作質性方向。</p><p>主角 A——製造業 QA 主管，22 年 QA 資歷——做完 MBTI 測出 INTJ，網路建議他去當「策略顧問、架構師、研究員」。他愣住了：「我累積這麼多 QA 經驗，跳策略顧問這也太遠了吧。」</p><p>同一時間，主角 B——國貿公司行政主管——測出 ENFP，建議她去當「藝術家、活動策劃、自由作家」。她笑出來：「我有房貸有小孩，去當自由作家是要全家喝西北風嗎？」</p><section data-kind="重點"><p>★
+</div></figure><p data-kind="眉標">(01)</p><h2>為什麼要雙測，不是只做 MBTI</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">網路上的 MBTI 只測「心理偏好」，給的職位建議往往脫離現實。把行為風格（PDP）與心理偏好（MBTI）交叉看，才能找到「你真實會做、做了又不會耗盡自己」的工作質性方向。</p><p>主角 A——製造業 QA 主管，22 年 QA 資歷——做完 MBTI 測出 INTJ，網路建議他去當「策略顧問、架構師、研究員」。他愣住了：「我累積這麼多 QA 經驗，跳策略顧問這也太遠了吧。」</p><p>同一時間，主角 B——國貿公司行政主管——測出 ENFP，建議她去當「藝術家、活動策劃、自由作家」。她笑出來：「我有房貸有小孩，去當自由作家是要全家喝西北風嗎？」</p><section data-kind="重點"><p>★
 <strong>單一測驗給你的建議要打七折。雙測交集給你的方向要乘以 1.5。</strong><br/>PDP 測「行為風格」——你在壓力下、跟人合作時實際怎麼做事；MBTI 測「心理偏好」——你喜歡怎麼想事情。兩個交集出來的，才是真實方向。
 </p></section><p><strong>兩條路徑，今天你走哪一條？</strong></p><figure data-kind="示意"><div class="path-grid">
 <div class="path-card">
@@ -1445,7 +1446,7 @@ figure[data-kind="示意"] .aipt-out.aipt-show,figure[data-kind="互動"] .aipt-
 </dl>
 </div></figure><section data-kind="重點"><p>★
 <strong>注意我給的不是「3 個具體職位」，是「1-2 類工作質性」。</strong>3 個具體職位是 CH1-6 收尾 + 課後 PRAC1 做的，那時候你會用 CH1-4 工作事件 + CH1-5 市場地圖一起篩。今天 CH1-2 的任務是「先給一個方向假設」，不是「定下來」。
-</p></section><p data-kind="眉標">(05)</p><h2>16 型 × 工作質性對應表</h2><p>找到自己的 MBTI 那一格，用螢光筆圈出「工作質性 2 條」「不適合情境 1 條」「轉職提醒 1 條」。PDP 主導軸作為修正——在 MBTI 推薦上加上你實際的行為風格。</p><figure data-kind="示意"><div class="mbti-group-label">分析型（NT 群）</div></figure><figure data-kind="示意"><div class="mbti-grid">
+</p></section><p data-kind="眉標">(05)</p><h2>16 型 × 工作質性對應表</h2><p>找到自己的 MBTI 那一格，用螢光筆圈出「工作質性 2 條」「不適合情境 1 條」「轉職提醒 1 條」。PDP 主導軸作為修正——在 MBTI 推薦上加上你實際的行為風格。</p><p data-kind="眉標">分析型（NT 群）</p><figure data-kind="示意"><div class="mbti-grid">
 <div class="mbti-card">
 <div class="mbti-type">INTJ</div>
 <div class="mbti-nickname">建築師</div>
@@ -1478,7 +1479,7 @@ figure[data-kind="示意"] .aipt-out.aipt-show,figure[data-kind="互動"] .aipt-
 <div class="mbti-row"><span class="mbti-dot">×</span><span>不適合：重複性高 + 程序固定的工作（會計、品管、資料 key-in）</span></div>
 <div class="mbti-row mbti-warn"><span class="mbti-dot">!</span><span>提醒：你會被新公司主管當「太雜不夠專注」——挑 1-2 個專案做深，別什麼都摸</span></div>
 </div>
-</div></figure><figure data-kind="示意"><div class="mbti-group-label">外交型（NF 群）</div></figure><figure data-kind="示意"><div class="mbti-grid">
+</div></figure><p data-kind="眉標">外交型（NF 群）</p><figure data-kind="示意"><div class="mbti-grid">
 <div class="mbti-card">
 <div class="mbti-type">INFJ</div>
 <div class="mbti-nickname">提倡者</div>
@@ -1511,7 +1512,7 @@ figure[data-kind="示意"] .aipt-out.aipt-show,figure[data-kind="互動"] .aipt-
 <div class="mbti-row"><span class="mbti-dot">×</span><span>不適合：高度結構化 + SOP 嚴密的職位（會計、品管、行政流程）</span></div>
 <div class="mbti-row mbti-warn"><span class="mbti-dot">!</span><span>提醒：你會被「太多選項」癱瘓——強迫每週鎖定 1 個主線，其餘擱置</span></div>
 </div>
-</div></figure><figure data-kind="示意"><div class="mbti-group-label">守護型（SJ 群）</div></figure><figure data-kind="示意"><div class="mbti-grid">
+</div></figure><p data-kind="眉標">守護型（SJ 群）</p><figure data-kind="示意"><div class="mbti-grid">
 <div class="mbti-card">
 <div class="mbti-type">ISTJ</div>
 <div class="mbti-nickname">物流師</div>
@@ -1544,7 +1545,7 @@ figure[data-kind="示意"] .aipt-out.aipt-show,figure[data-kind="互動"] .aipt-
 <div class="mbti-row"><span class="mbti-dot">×</span><span>不適合：完全獨立作業 + 高技術門檻的職位（純研發、數據科學家）</span></div>
 <div class="mbti-row mbti-warn"><span class="mbti-dot">!</span><span>提醒：你會「太在乎別人怎麼看你」影響決策——練習「這個決定 3 年後我會後悔嗎」當篩選</span></div>
 </div>
-</div></figure><figure data-kind="示意"><div class="mbti-group-label">探險型（SP 群）</div></figure><figure data-kind="示意"><div class="mbti-grid">
+</div></figure><p data-kind="眉標">探險型（SP 群）</p><figure data-kind="示意"><div class="mbti-grid">
 <div class="mbti-card">
 <div class="mbti-type">ISTP</div>
 <div class="mbti-nickname">鑑賞家</div>
@@ -1577,7 +1578,7 @@ figure[data-kind="示意"] .aipt-out.aipt-show,figure[data-kind="互動"] .aipt-
 <div class="mbti-row"><span class="mbti-dot">×</span><span>不適合：長時間獨處 + 高度數據分析的職位（會計、純研究）</span></div>
 <div class="mbti-row mbti-warn"><span class="mbti-dot">!</span><span>提醒：你會「不愛規劃」讓人覺得不可靠——CH2-7 入職前列 30/60/90 天計畫就是給你的解藥</span></div>
 </div>
-</div></figure><p data-kind="眉標">(06)</p><h2>結果只當假設：這最重要</h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">雙測結果不是你的定論。它是一個「起點假設」，等下午 CH1-4 用 10 年工作事件清單再驗一次——那才是真正的答案。</p><p><strong>三個原因，為什麼要說「假設」不說「結論」：</strong></p><p><strong>第一</strong>：測驗只能反映你過去 3 個月的狀態。學員在職場累積多年經驗，很多人是「裝出來的 D」「過勞的 I」「被迫的 C」——測驗測到的可能是被環境塑造的你，不是本來的你。</p><p><strong>第二</strong>：PDP 跟 MBTI 可能矛盾。比如你 PDP 是老虎 D 但 MBTI 是 INFP——這不是測錯，是說「你逼自己變成老虎，但內心其實是 INFP」。這時候你接下來的問題不是「我適合什麼」，是「我要繼續逼自己當老虎，還是回去當 INFP」。</p><p><strong>第三</strong>：今天的雙測結果，還沒看過你的工作事件。CH1-4 我們會做「過去 10 年工作事件清單」≥ 10 件——那時候用工作證據再驗證一次今天的假設。</p><section data-kind="重點"><p>!
+</div></figure><p data-kind="眉標">(06)</p><h2>結果只當假設：這最重要</h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">雙測結果不是你的定論。它是一個「起點假設」，等下午 CH1-4 用 10 年工作事件清單再驗一次——那才是真正的答案。</p><p><strong>三個原因，為什麼要說「假設」不說「結論」：</strong></p><p><strong>第一</strong>：測驗只能反映你過去 3 個月的狀態。學員在職場累積多年經驗，很多人是「裝出來的 D」「過勞的 I」「被迫的 C」——測驗測到的可能是被環境塑造的你，不是本來的你。</p><p><strong>第二</strong>：PDP 跟 MBTI 可能矛盾。比如你 PDP 是老虎 D 但 MBTI 是 INFP——這不是測錯，是說「你逼自己變成老虎，但內心其實是 INFP」。這時候你接下來的問題不是「我適合什麼」，是「我要繼續逼自己當老虎，還是回去當 INFP」。</p><p><strong>第三</strong>：今天的雙測結果，還沒看過你的工作事件。CH1-4 我們會做「過去 10 年工作事件清單」≥ 10 件——那時候用工作證據再驗證一次今天的假設。</p><section data-kind="重點"><p>!
 <strong>雙測結果矛盾或不認同不是失敗，是一個訊號。</strong>這個訊號告訴你：你需要在 CH1-4 用「工作事件」而不是「測驗」來決定方向。今天先選 2 條可能職位路線寫在紙上——下午用工作證據篩、用市場條件篩，最終 CH1-6 收斂成 1 條。
 </p></section><p><strong>卡關了怎麼辦：</strong></p><details><summary>雷達均衡無主導（PDP 4 軸都 7-8 分）</summary><p>用「最近 1 年最有成就感的 3 件事」決定主導——把這 3 件事寫下來，看共通的行為風格是哪一軸</p></details><details><summary>MBTI 邊界值（某維度 2:2）</summary><p>給自己「X 型」（如 ENXP），看兩種解讀（ENTP vs ENFP）哪個你最近 3 個月更像</p></details><details><summary>PDP 與 MBTI 指向相反（如老虎 D + INFP）</summary><p>不是測錯，是「裝的 vs 真的」的訊號。問自己：「我願意繼續裝下去 10 年嗎？」答案決定方向</p></details><details><summary>學員不認同結果（直接說「我不是這樣」）</summary><p>先記下「我不認同這個結果」當作一個訊號——CH1-4 工作事件清單再驗一次</p></details><details><summary>測完不知道收斂哪 2 條路線</summary><p>從工作質性 2 條對應的「可能職位範例」直接選 2 個，憑直覺先寫</p></details><p data-kind="眉標">(07)</p><h2>動手練習：寫下你的雙測結果</h2><p>兩條路徑共通的最終任務——手上要有一張寫完整 4 行的紙。</p><section data-kind="步驟" data-label="1"><h3>畫出 PDP 雷達圖</h3><p>在雙測卡 P2 正面，把 D / I / S / C 四個分數標在四角，連起來看形狀。主導軸最高分那個就是你的「動物型」。</p></section><section data-kind="步驟" data-label="2"><h3>找到你的 16 型那格</h3><p>翻到 16 型 × 工作質性對應表，找到你的 MBTI 型，用螢光筆圈出「工作質性 2 條」「不適合情境 1 條」「轉職提醒 1 條」。</p></section><section data-kind="步驟" data-label="3"><h3>填寫反思格</h3><p>在雙測卡 P2 反面填寫下方 4 行。記得在紙的上半頁寫一個大大的「假設」兩個字。</p></section><figure data-kind="示意"><div class="fill-form">
 <div class="fill-form-label">雙測結果記錄（課中填寫）</div>
@@ -1601,7 +1602,7 @@ figure[data-kind="示意"] .aipt-out.aipt-show,figure[data-kind="互動"] .aipt-
 <div class="fill-key">路線 B（可能職位）</div>
 <input aria-label="可能職位路線 B" class="fill-blank" placeholder="如：B2B 顧問" type="text"/>
 </div>
-</div></figure><p data-kind="看到">完成標準（自我確認）</p><p data-kind="看到">PDP 4 個分數有具體數字 ／ MBTI 有 4 個字母（或 X 型）／ 工作質性寫的是「質性類別」而不是具體職位 ／ 2 條路線是「職位類型」不是網路 MBTI 脫離現實的建議 ／ 紙上有寫「假設」兩個大字</p><p data-kind="眉標">(08)</p><h2>常見錯誤 3 條</h2><table><tbody><tr><th>錯誤 1<br/>把雙測當定論</th><td>測完 ENFP，下午 CH1-4 列工作事件時，只挑「符合 ENFP 感染力」的事件，把「多年行政流程細節」全部跳過——導致可遷移技能盤點失準。<br/><strong>解法：</strong>「CH1-4 工作事件清單以工作證據為主，PDP 雙測只當輔助標籤」。如果有些工作事件跟今天測的結果不符，<em>那才是有價值的事件</em>，留下來。</td></tr><tr><th>錯誤 2<br/>強迫排序 3 個具體職位</th><td>看完 16 型 cell，直接把「工作質性 2 條」展開成「3 個具體職位排序」，拷貝網路 MBTI 建議，沒經過 CH1-4 工作事件 + CH1-5 市場地圖兩層篩。<br/><strong>解法：</strong>今天只到「1-2 類工作質性 + 2 條可能路線」。3 個具體職位是 CH1-6 收尾 + 課後 PRAC1 做的。</td></tr><tr><th>錯誤 3<br/>雙測矛盾就放棄</th><td>測出老虎 D 主導 13 分 + MBTI INFP——直覺覺得「兩個結果完全相反，這份雙測沒意義」，把紙摺起來，後半段都在發呆。<br/><strong>解法：</strong>矛盾不是失敗，是訊號。「你長期逼自己當老虎，內心其實是 INFP」——接下來的問題是「要繼續逼自己當老虎，還是換一個能當 INFP 的工作」。</td></tr></tbody></table><p data-kind="眉標">(09)</p><h2>檢核題</h2><figure data-kind="互動" data-value="CH1-2.html#8"><div class="quiz-item">
+</div></figure><section data-kind="看到"><p><strong>完成標準（自我確認）</strong></p><p data-kind="看到">PDP 4 個分數有具體數字 ／ MBTI 有 4 個字母（或 X 型）／ 工作質性寫的是「質性類別」而不是具體職位 ／ 2 條路線是「職位類型」不是網路 MBTI 脫離現實的建議 ／ 紙上有寫「假設」兩個大字</p></section><p data-kind="眉標">(08)</p><h2>常見錯誤 3 條</h2><table><tbody><tr><th>錯誤 1<br/>把雙測當定論</th><td>測完 ENFP，下午 CH1-4 列工作事件時，只挑「符合 ENFP 感染力」的事件，把「多年行政流程細節」全部跳過——導致可遷移技能盤點失準。<br/><strong>解法：</strong>「CH1-4 工作事件清單以工作證據為主，PDP 雙測只當輔助標籤」。如果有些工作事件跟今天測的結果不符，<em>那才是有價值的事件</em>，留下來。</td></tr><tr><th>錯誤 2<br/>強迫排序 3 個具體職位</th><td>看完 16 型 cell，直接把「工作質性 2 條」展開成「3 個具體職位排序」，拷貝網路 MBTI 建議，沒經過 CH1-4 工作事件 + CH1-5 市場地圖兩層篩。<br/><strong>解法：</strong>今天只到「1-2 類工作質性 + 2 條可能路線」。3 個具體職位是 CH1-6 收尾 + 課後 PRAC1 做的。</td></tr><tr><th>錯誤 3<br/>雙測矛盾就放棄</th><td>測出老虎 D 主導 13 分 + MBTI INFP——直覺覺得「兩個結果完全相反，這份雙測沒意義」，把紙摺起來，後半段都在發呆。<br/><strong>解法：</strong>矛盾不是失敗，是訊號。「你長期逼自己當老虎，內心其實是 INFP」——接下來的問題是「要繼續逼自己當老虎，還是換一個能當 INFP 的工作」。</td></tr></tbody></table><p data-kind="眉標">(09)</p><h2>檢核題</h2><figure data-kind="互動" data-value="CH1-2.html#8"><div class="quiz-item">
 <div class="quiz-q">Q1｜以下哪個敘述最準確地解釋「為什麼要做 PDP × MBTI 雙測，不做單一 MBTI 就好」？</div>
 <div class="quiz-opts">
 <label class="quiz-opt">

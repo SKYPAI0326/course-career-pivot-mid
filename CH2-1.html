@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -619,7 +621,7 @@ figure[data-kind="示意"] .reflection-prompt,figure[data-kind="互動"] .reflec
 <div class="outcome-item">能用 STAR 框架把「協助 / 參與 / 配合」升級為「主導 / 統籌 / 制定 + 量化結果」，課內完成 2 段</div>
 <div class="outcome-item">能對 10+ 年履歷做「核心 5 / 加分 3 / 該刪 N」斷捨離，把 5 頁壓縮到 1.5 頁</div>
 <div class="outcome-item">帶走 2 段 STAR 草稿作為 CH2-2 AI 潤稿的輸入材料；5 段完整稿留 PRAC2 課後補</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>破題：<em>22 年努力，為什麼變成扣分項？</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">問題不在「做過什麼」，問題在「怎麼說」。學員的履歷有兩大致命錯誤：動詞用了新鮮人的字眼，多年資歷看起來像實習生；以及寫了一堆「做了什麼」但沒寫「做出什麼」，HR 30 秒掃過去抓不到亮點。</p><p>主角 A 坐在書桌前，22 年的履歷攤在桌上——A4 紙印了 5 張，密密麻麻寫滿「協助 ISO 認證」「參與品管會議」「配合客戶稽核」。他鎖定 CH1-6 主攻第 1 名「製造業數位轉型 PM」投履歷，但獵頭看了第一頁就回信：「資歷看起來都是 QA，看不出 PM 的影子。」他百思不解：明明寫了 22 年的努力，為什麼變成扣分項？</p><p>主角 B 也卡關。國貿行政 14 年資歷的經歷她寫成 3 頁，每段都是「處理 OOO」「協助 XXX」「負責 △△△」。她想投 B2B 行銷企劃，發了 30 份履歷沒人回。前同事看了一眼說：「妳這份履歷沒一個數字、沒一個結果，HR 看不出妳做過什麼。」</p><section data-kind="重點"><p>◎
+</div></figure><p data-kind="眉標">(01)</p><h2>破題：<em>22 年努力，為什麼變成扣分項？</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">問題不在「做過什麼」，問題在「怎麼說」。學員的履歷有兩大致命錯誤：動詞用了新鮮人的字眼，多年資歷看起來像實習生；以及寫了一堆「做了什麼」但沒寫「做出什麼」，HR 30 秒掃過去抓不到亮點。</p><p>主角 A 坐在書桌前，22 年的履歷攤在桌上——A4 紙印了 5 張，密密麻麻寫滿「協助 ISO 認證」「參與品管會議」「配合客戶稽核」。他鎖定 CH1-6 主攻第 1 名「製造業數位轉型 PM」投履歷，但獵頭看了第一頁就回信：「資歷看起來都是 QA，看不出 PM 的影子。」他百思不解：明明寫了 22 年的努力，為什麼變成扣分項？</p><p>主角 B 也卡關。國貿行政 14 年資歷的經歷她寫成 3 頁，每段都是「處理 OOO」「協助 XXX」「負責 △△△」。她想投 B2B 行銷企劃，發了 30 份履歷沒人回。前同事看了一眼說：「妳這份履歷沒一個數字、沒一個結果，HR 看不出妳做過什麼。」</p><section data-kind="重點"><p>◎
 <strong>轉職特化提醒：</strong>你會覺得「量化、數字、結果」聽起來像年輕人的 KPI 把戲。不是——學員的量化是「我帶過多少人 / 我節省過多少錢 / 我縮短過多少時間」，<strong>這些數字證明你管過事、扛過責任、影響過結果</strong>。新鮮人沒這些數字，你有，只是沒寫出來。
 </p></section><p data-kind="眉標">(02)</p><h2>核心概念：STAR 框架 + 量化動詞清單 + 斷捨離決策樹</h2><p>接下來 40 分鐘，我們做兩件事：用 <strong>STAR 框架</strong>把每段經歷從「協助參與配合」改寫成「主導統籌帶領 + 量化結果」；用<strong>斷捨離決策樹</strong>把 10+ 年履歷濃縮成 2 頁，留下能讓 HR 30 秒看懂的核心 5 段。</p><h3>概念 A STAR 框架四元素</h3><p><strong>S 情境</strong>：1-2 句背景（為什麼有這件事）<br/><strong>T 任務</strong>：1 句你的角色 + 目標<br/><strong>A 行動</strong>：2-3 句用<strong>主動動詞</strong>，禁用「協助 / 參與」<br/><strong>R 結果</strong>：1 句量化成果（百分比 / 金額 / 人數 / 時間）<br/><br/>履歷最怕「年資很長但沒亮點」。STAR 強迫每段寫出結果，多年資歷變成「22 個量化成果」。</p><h3>概念 C 斷捨離標籤系統</h3><p><strong>核心 5</strong>：投這個職位最相關的 5 段（必寫 STAR + 量化）<br/><strong>加分 3</strong>：跨界轉折點 / 行業傳奇 / 唯一相關（縮寫 1-2 行帶過）<br/><strong>該刪 N</strong>：與目標職位無關的所有其他經歷（合併成 1 行 summary 或全砍）<br/><br/>10+ 年履歷如果照寫全部會超過 5 頁，HR 看 30 秒就放棄。</p><p><strong>概念 B：進階版量化動詞清單（24 個，分 4 類）</strong>。新鮮人版本禁用：協助 / 參與 / 學習 / 配合 / 支援 / 幫忙 / 跟進 / 處理。學員要用「動詞本身就帶資歷感」的字眼，搭配量化結果：</p><h3>領導類 帶人 / 帶事</h3><ul>
 <li>主導 → 帶多少人？多大專案？多少預算？</li>

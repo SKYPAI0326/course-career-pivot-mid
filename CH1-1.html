@@ -245,6 +245,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]{backgroun
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]::before{content:attr(data-label);float:left;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.9rem;font-weight:700;line-height:1;margin:0 12px 0 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="步驟"]>h3{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;min-height:30px;font-size:1.1rem;line-height:1.55;margin:0 0 14px;color:var(--ink)}
 main:is([data-正文],:not([data-正文])) [data-kind="看到"]{background:var(--tint);border:1px solid var(--tint-line);border-left:3px solid var(--accent);border-radius:6px;padding:11px 16px;margin:14px 0 16px;font-size:.95rem;line-height:1.85}
+main:is([data-正文],:not([data-正文])) section[data-kind="看到"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"],main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:20px 0}
 main:is([data-正文],:not([data-正文])) section[data-kind="重點"]>:last-child,main:is([data-正文],:not([data-正文])) section[data-kind="讀完之後"]>:last-child{margin-bottom:0}
 main:is([data-正文],:not([data-正文])) [data-kind="範例"],main:is([data-正文],:not([data-正文])) blockquote{background:var(--surface);border-left:3px solid var(--ink);border-radius:0 6px 6px 0;padding:16px 20px;margin:20px 0;font-size:.95rem}
@@ -393,6 +394,7 @@ main:is([data-正文],:not([data-正文])) section[data-kind="步驟"].ux-collap
 .ux-sub-li.is-checked .ux-sub-box{background:var(--accent);border-color:var(--accent)}
 .ux-sub-li.is-checked .ux-sub-box::after{content:"✓"}
 .ux-check-summary{font-size:.82rem;font-weight:700;color:var(--accent-dark);margin-left:8px;padding:2px 8px;border-radius:99px;background:var(--tint);border:1px solid var(--tint-line)}
+.ux-check-summary-block{display:inline-block;margin:4px 0 6px}
 
 /* 快捷鍵鍵帽與 Mac/Windows 強調模式 */
 kbd.ux-kbd{display:inline-block;padding:1px 6px;margin:0 2px;font-family:var(--mono);font-size:.84em;line-height:1.45;color:var(--kbd-ink);background:var(--kbd-bg);border:1px solid var(--kbd-line);border-bottom-width:2px;border-radius:4px;vertical-align:1px}
@@ -555,6 +557,7 @@ figure[data-kind="示意"] .outcomes,figure[data-kind="互動"] .outcomes{displa
 figure[data-kind="示意"] .outcomes-label,figure[data-kind="互動"] .outcomes-label{font-size:.72rem;color:var(--c-text);letter-spacing:.15em;font-weight:500;margin-bottom:4px}
 figure[data-kind="示意"] .outcome-item,figure[data-kind="互動"] .outcome-item{font-size:.88rem;color:var(--c-muted);line-height:1.8}
 figure[data-kind="示意"] em,figure[data-kind="互動"] em{font-style:normal;color:var(--c-text)}
+figure[data-kind="示意"] .stat-row,figure[data-kind="互動"] .stat-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin:24px 0}
 figure[data-kind="示意"] .stat-card,figure[data-kind="互動"] .stat-card{background:var(--c-card);border:1px solid var(--c-border);border-radius:var(--radius);padding:20px 22px;text-align:center}
 figure[data-kind="示意"] .stat-num,figure[data-kind="互動"] .stat-num{font-family:'Shippori Mincho',serif;font-size:2rem;font-weight:700;color:var(--c-text);line-height:1.2;margin-bottom:6px}
 figure[data-kind="示意"] .stat-label,figure[data-kind="互動"] .stat-label{font-size:.75rem;color:var(--c-muted);letter-spacing:.04em;line-height:1.6}
@@ -586,6 +589,7 @@ figure[data-kind="示意"] .quiz-ans summary,figure[data-kind="互動"] .quiz-an
 figure[data-kind="示意"] .quiz-ans summary:hover,figure[data-kind="互動"] .quiz-ans summary:hover{opacity:.8}
 figure[data-kind="示意"] .quiz-ans div,figure[data-kind="互動"] .quiz-ans div{padding:12px 16px;background:var(--c-surface);border-radius:var(--radius);line-height:1.85;margin-top:8px}
 @media(prefers-reduced-motion:reduce){figure[data-kind="示意"] *,figure[data-kind="互動"] *{animation:none!important;transition:none!important}}
+@media(max-width:600px){figure[data-kind="示意"] .stat-row,figure[data-kind="互動"] .stat-row{grid-template-columns:1fr}}
 @media(max-width:600px){figure[data-kind="示意"] .fill-row,figure[data-kind="互動"] .fill-row{grid-template-columns:1fr}}</style>
 <script>(function(){try{var p=JSON.parse(localStorage.getItem('career-pivot-mid_prefs_v1')||'{}'),r=document.documentElement;if(p.theme&&p.theme!=='light')r.setAttribute('data-theme',p.theme);if(p.font&&p.font!=='md')r.setAttribute('data-font',p.font);if(p.os&&p.os!=='all')r.setAttribute('data-os',p.os)}catch(e){}})()</script>
 </head>
@@ -619,20 +623,24 @@ figure[data-kind="示意"] .quiz-ans div,figure[data-kind="互動"] .quiz-ans di
 <div class="outcome-item">能說出 2026 轉職 3 個降溫數據，用數字而非感覺回應「我這年紀能換嗎」</div>
 <div class="outcome-item">能說出轉職 5 大痛點，並找出自己最有感的 1–2 條</div>
 <div class="outcome-item">能完成 30 秒「為什麼今天來」自介：我是誰 + 工作幾年 + 對應痛點編號</div>
-</div></figure><p data-kind="眉標">(01)</p><h2>破題｜2026 轉職實況 <em>3 個降溫數據</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">學員走進教室的預設情緒是「焦慮 + 自我懷疑」。用事實校準預期，不誇大、不販賣恐懼——這 3 個數字對應轉職前三大恐懼：我做得到嗎、會不會大降薪、要花多久。</p><p>你今天請一天假坐在這裡，多半也經歷過那個失眠的晚上。所以我們第一件事不是教方法，是把數字攤開讓你看。</p><p>我不會跟你說「年齡只是數字」——你心裡知道嫌晚，跟你講漂亮話沒用。我也不會跟你說「再不轉就被淘汰」——這是行銷話術，不是事實。</p><section data-kind="重點"><p>🧭
+</div></figure><p data-kind="眉標">(01)</p><h2>破題｜2026 轉職實況 <em>3 個降溫數據</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">學員走進教室的預設情緒是「焦慮 + 自我懷疑」。用事實校準預期，不誇大、不販賣恐懼——這 3 個數字對應轉職前三大恐懼：我做得到嗎、會不會大降薪、要花多久。</p><p>你今天請一天假坐在這裡，多半也經歷過那個失眠的晚上。所以我們第一件事不是教方法，是把數字攤開讓你看。</p><p>我不會跟你說「年齡只是數字」——你心裡知道嫌晚，跟你講漂亮話沒用。我也不會跟你說「再不轉就被淘汰」——這是行銷話術，不是事實。</p><section data-kind="重點"><p>🧭
 <strong>這課的前提：年紀沒有幫助。</strong><br/>35 歲不會自動讓你比 25 歲值錢；50 歲不會自動讓你比 40 歲穩。年資是「曾經經歷過」的事實，不是「我比較強」的證明。<br/><br/>但市場會問你年紀。我們教你怎麼回答——<strong>不是用年紀辯護，是用實力站著</strong>。
-</p></section><figure data-kind="示意"><div class="stat-card">
+</p></section><figure data-kind="示意"><div class="stat-row">
+<div class="stat-card">
 <div class="stat-num">62%</div>
 <div class="stat-label">跨領域轉職成功率<br/>（半年內找到正職）<br/>你以為：30% 以下</div>
-</div></figure><figure data-kind="示意"><div class="stat-card">
+</div>
+<div class="stat-card">
 <div class="stat-num">-3%～+8%</div>
 <div class="stat-label">轉職後薪資變動中位數<br/>你以為：至少降 30%<br/>中位數是「微降到微升」</div>
-</div></figure><figure data-kind="示意"><div class="stat-card">
+</div>
+<div class="stat-card">
 <div class="stat-num">4.5 個月</div>
 <div class="stat-label">平均轉職耗時<br/>（投履歷到拿 offer）<br/>你以為：12 個月以上</div>
+</div>
 </div></figure><section data-kind="重點"><p>📌
 <strong>62%、微降微升、4.5 個月。</strong>這三個數字，是你今天請假的理由。不是因為你年紀大要拚命，是因為數字告訴你這件事是可做的。我們今天 8 小時，就是把那 62% 的 8 個關鍵動作講完。<br/><br/><em>⚠ 數據聲明：以上數字為 2026-Q2 推估值，基於 2025-Q4 至 2026-Q1 之公開資料（104 / 1111 / 主計總處）合成。講師授課前須以最新公布資料校準。</em>
-</p></section><p data-kind="眉標">(02)</p><h2>概念｜轉職 <em>5 大痛點</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">用「點名 + 舉手」帶過，每條問完讓學員舉手「這條是你的痛點嗎」，目的是建立同儕感——讓每個人看到「不是只有我這樣」。這 8 小時，每個單元都對應一條痛點的解法。</p><table><tbody><tr><th>#1 履歷太長砍不下</th><td>10+ 年經歷，履歷拉到 5 頁。砍前 5 年好像把自己砍一半，不砍又被 HR 翻 30 秒就丟。<br/><strong>→ 對應單元：CH2-1 履歷 STAR + 斷捨離</strong></td></tr><tr><th>#2 不知道過去經驗能轉去哪</th><td>知道自己會 A、會 B、會 C，但不知道市場上「會 A+B+C 的人」叫什麼職位、薪水多少、哪家公司要。<br/><strong>→ 對應單元：CH1-4 可遷移技能盤點 + CH1-5 市場地圖</strong></td></tr><tr><th>#3 被問「為什麼這年紀還換工作」沒答案</th><td>真實答案是「公司沒前景 / 主管很雷 / 想換領域」，但這些話講不出口。每次面試都卡這題。<br/><strong>→ 對應單元：CH2-3 轉職面試 5 大問題</strong></td></tr><tr><th>#4 怕降薪、怕被當「貴」、怕主管比我年輕</th><td>心理門檻高過實際門檻。常見內心戲：「我這年紀去當 PM，老闆是 32 歲，我要叫他什麼？」<br/><strong>→ 對應單元：CH2-5 薪資談判 3 劇本 + CH2-7 30/60/90 天計畫</strong></td></tr><tr><th>#5 想換但不敢裸辭</th><td>有房貸有小孩有長輩，沒有「先休息半年慢慢找」的本錢。但邊上班邊投又投不動。<br/><strong>→ 對應單元：CH2-6 跨領域過渡策略（不裸辭 / 副業試水）</strong></td></tr></tbody></table><p>念完這 5 條，請你心裡記一個數字：<strong>這 5 條裡，有幾條是你今天的痛點？</strong>等下你自介的時候會用到。</p><p data-kind="眉標">(03)</p><h2>概念｜這 8 小時<em>能解決什麼、不能解決什麼</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">很多課程開場只講「能給你什麼」，本課反向設計：先講不能給你什麼。學員最反感過度承諾——誠實揭露邊界後，他的腦袋才會空出來吸收方法。</p><h3>這 8 小時你會帶走的</h3><p>能解決</p><figure data-kind="示意"><div class="tool-list">
+</p></section><p data-kind="眉標">(02)</p><h2>概念｜轉職 <em>5 大痛點</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">用「點名 + 舉手」帶過，每條問完讓學員舉手「這條是你的痛點嗎」，目的是建立同儕感——讓每個人看到「不是只有我這樣」。這 8 小時，每個單元都對應一條痛點的解法。</p><table><tbody><tr><th>#1 履歷太長砍不下</th><td>10+ 年經歷，履歷拉到 5 頁。砍前 5 年好像把自己砍一半，不砍又被 HR 翻 30 秒就丟。<br/><strong>→ 對應單元：CH2-1 履歷 STAR + 斷捨離</strong></td></tr><tr><th>#2 不知道過去經驗能轉去哪</th><td>知道自己會 A、會 B、會 C，但不知道市場上「會 A+B+C 的人」叫什麼職位、薪水多少、哪家公司要。<br/><strong>→ 對應單元：CH1-4 可遷移技能盤點 + CH1-5 市場地圖</strong></td></tr><tr><th>#3 被問「為什麼這年紀還換工作」沒答案</th><td>真實答案是「公司沒前景 / 主管很雷 / 想換領域」，但這些話講不出口。每次面試都卡這題。<br/><strong>→ 對應單元：CH2-3 轉職面試 5 大問題</strong></td></tr><tr><th>#4 怕降薪、怕被當「貴」、怕主管比我年輕</th><td>心理門檻高過實際門檻。常見內心戲：「我這年紀去當 PM，老闆是 32 歲，我要叫他什麼？」<br/><strong>→ 對應單元：CH2-5 薪資談判 3 劇本 + CH2-7 30/60/90 天計畫</strong></td></tr><tr><th>#5 想換但不敢裸辭</th><td>有房貸有小孩有長輩，沒有「先休息半年慢慢找」的本錢。但邊上班邊投又投不動。<br/><strong>→ 對應單元：CH2-6 跨領域過渡策略（不裸辭 / 副業試水）</strong></td></tr></tbody></table><p>念完這 5 條，請你心裡記一個數字：<strong>這 5 條裡，有幾條是你今天的痛點？</strong>等下你自介的時候會用到。</p><p data-kind="眉標">(03)</p><h2>概念｜這 8 小時<em>能解決什麼、不能解決什麼</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">很多課程開場只講「能給你什麼」，本課反向設計：先講不能給你什麼。學員最反感過度承諾——誠實揭露邊界後，他的腦袋才會空出來吸收方法。</p><h3>這 8 小時你會帶走的</h3><p>能解決</p><figure data-kind="示意"><div class="tool-list">
 <div class="tool-list-item"><span class="tool-check">✓</span>一份可送出的履歷骨架（CH2-1 課內完成 2 段 STAR + 量化）</div>
 <div class="tool-list-item"><span class="tool-check">✓</span>5 個轉職面試題的自己版本答法（CH2-3 課內寫 2 題）</div>
 <div class="tool-list-item"><span class="tool-check">✓</span>一張個人轉職方向地圖（CH1-6 收斂 3 個目標職位排序）</div>
@@ -647,7 +655,7 @@ figure[data-kind="示意"] .quiz-ans div,figure[data-kind="互動"] .quiz-ans di
 <div class="tool-list-item"><span class="tool-check" style="color:var(--c-faint)">✗</span>不解決「想轉但什麼都不想做」——本課前提是你願意花時間在轉職上</div>
 </div></figure><section data-kind="重點"><p>💡
 我把不能給你的攤開講，是因為我不想你下午三點才發現「這堂課不是我要的」。<strong>如果上面這 6 條「不能解決」裡面，有一條剛好是你今天最想要的——你現在去櫃台退費還來得及。</strong>（通常沒人起身——但這個停頓本身就是信任建立的動作。）
-</p></section><p data-kind="眉標">(04)</p><h2>案例｜雙主線預告：<em>主角 A + 主角 B</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">後續 13 個單元的所有範例履歷、面試、薪資談判都掛這兩條。學員今天會反覆聽到這兩個名字。第一次出場要讓學員記得住，並找出自己比較接近哪一條主線。</p><h3>主角 A 製造業 QA 主管 → 新創 PM</h3><p>工具機廠 QA 主管，工作 22 年，年薪 NT$ 120 萬。產業外移壓力 + AI 自動化衝擊，想做更貼近終端用戶的事。</p><figure data-kind="示意"><div class="tool-list">
+</p></section><p data-kind="眉標">(04)</p><h2>案例｜雙主線預告：<em>主角 A + 主角 B</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">後續 13 個單元的所有範例履歷、面試、薪資談判都掛這兩條。學員今天會反覆聽到這兩個名字。第一次出場要讓學員記得住，並找出自己比較接近哪一條主線。</p><h3>主角 A 製造業 QA 主管 → 新創 PM</h3><p>工具機廠 QA 主管，工作 22 年，年薪 NT$ 120 萬。產業外移壓力 + AI 自動化衝擊，想做更貼近終端用戶的事。</p><figure data-kind="示意"><div class="tool-list">
 <div class="tool-list-item"><span class="tool-check">→</span>目標職位：新創 PM / 製造業數位轉型顧問</div>
 <div class="tool-list-item"><span class="tool-check">→</span>PDP × MBTI：貓頭鷹 C + INTJ（分析型 + 規劃型）</div>
 <div class="tool-list-item"><span class="tool-check">→</span>困境：「履歷有 22 年，新創寫歡迎 5–10 年，被秒拒過 6 次」</div>
@@ -657,7 +665,7 @@ figure[data-kind="示意"] .quiz-ans div,figure[data-kind="互動"] .quiz-ans di
 <div class="tool-list-item"><span class="tool-check">→</span>PDP × MBTI：孔雀 I + ENFP（影響型 + 探索型）</div>
 <div class="tool-list-item"><span class="tool-check">→</span>困境：「我會的就是『打雜』，怎麼變成行銷？我又沒作品集」</div>
 <div class="tool-list-item"><span class="tool-check">→</span>最有感痛點：#2 不知道能轉去哪 + #5 不敢裸辭</div>
-</div></figure><p>主角 A 是「資深 + 專業領域受衝擊」型，主角 B 是「不算資深但卡天花板」型。等下你做自介的時候，可以心裡先掂掂自己比較接近哪一條——之後 7 個多小時，你就跟著比較像你的那條主線走。</p><p data-kind="眉標">(05)</p><h2>反思｜<em>30 秒「為什麼今天來」自介</em></h2><p data-kind="導言">為什麼這很重要</p><p data-kind="導言">學員開口的心理門檻很高（怕說錯、怕別人比自己強）。第一次開口的時間越晚，越難開口。30 秒 + 固定 3 題 + 不用準備——把門檻降到任何人都能做。一旦在第一節課開口過一次，整天他就不會覺得「自己是來偷聽的」。</p><p>拿起桌上「我的痛點編號 + 30 秒自介卡」（A6 紙卡）。</p><figure data-kind="示意"><div class="fill-form">
+</div></figure><p>主角 A 是「資深 + 專業領域受衝擊」型，主角 B 是「不算資深但卡天花板」型。等下你做自介的時候，可以心裡先掂掂自己比較接近哪一條——之後 7 個多小時，你就跟著比較像你的那條主線走。</p><p data-kind="眉標">(05)</p><h2>反思｜<em>30 秒「為什麼今天來」自介</em></h2><p data-kind="眉標">為什麼這很重要</p><p data-kind="導言">學員開口的心理門檻很高（怕說錯、怕別人比自己強）。第一次開口的時間越晚，越難開口。30 秒 + 固定 3 題 + 不用準備——把門檻降到任何人都能做。一旦在第一節課開口過一次，整天他就不會覺得「自己是來偷聽的」。</p><p>拿起桌上「我的痛點編號 + 30 秒自介卡」（A6 紙卡）。</p><figure data-kind="示意"><div class="fill-form">
 <div class="fill-form-label">30 秒自介 · 現在就寫</div>
 <div class="fill-row">
 <div class="fill-key">我是誰</div>
